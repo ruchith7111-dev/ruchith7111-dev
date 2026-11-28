@@ -54,6 +54,8 @@ These represent my current career direction and areas of interest, not claims of
     <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,c,java&theme=dark&perline=3"/>
     <img src="https://skillicons.dev/icons?i=py,c,java&theme=light&perline=3" alt="Python, C and Java icons from Skill Icons"/>
   </picture>
+  <br/>
+  <img src="https://img.shields.io/badge/SQL-Query_Language-4479A1?style=flat-square" alt="SQL query language"/>
 </p>
 
 ### Data Analysis & Machine Learning Libraries
@@ -67,10 +69,10 @@ These represent my current career direction and areas of interest, not claims of
 ### Development & Version Control
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,github&theme=dark&perline=2"/>
-    <img src="https://skillicons.dev/icons?i=git,github&theme=light&perline=2" alt="Git and GitHub icons from Skill Icons"/>
-  </picture>
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
+  <a href="https://github.com/ruchith7111-dev">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
 </p>
 
 ## ✦ 04 / MACHINE LEARNING & DATA SCIENCE
@@ -306,42 +308,23 @@ I aim to understand the requirement before coding, plan the smallest useful impl
 
 ### Verified Digital Badges
 
-*Select a badge to open its issuer-hosted verification page.*
+*Each badge below links directly to its issuer verification page. The issuer badge ID is shown where the exact badge title could not be independently confirmed, avoiding incorrect title-to-link pairings.*
 
-**Credly · IBM SkillsBuild**
+**Credly**
 
-<p>
-  <a href="https://www.credly.com/badges/aae74aa1-d7c3-4465-a0fa-3019b5323a12/public_url">
-    <img src="https://img.shields.io/badge/Foundations_in_Generative_AI-IBM_SkillsBuild-1261FE?style=flat-square" alt="Foundations in Generative AI — IBM SkillsBuild"/>
-  </a>
-  <a href="https://www.credly.com/badges/f66222e7-2ea9-4085-99ea-0ffe2dd2822a/public_url">
-    <img src="https://img.shields.io/badge/Credly_Digital_Badge-View_Credential-5B6573?style=flat-square" alt="Additional Credly digital badge — view credential"/>
-  </a>
-  <a href="https://www.credly.com/badges/fadc4d39-38c3-4e4d-a0f2-424309f20be9/public_url">
-    <img src="https://img.shields.io/badge/Credly_Digital_Badge-View_Credential-5B6573?style=flat-square" alt="Additional Credly digital badge — view credential"/>
-  </a>
-</p>
-
-- **Foundations in Generative AI** — IBM SkillsBuild · Issued 22 May 2026
-- Two additional Credly badge records are linked above; their exact titles are not displayed here because they have not been confirmed.
+| Credential | Verification |
+|:--|:--|
+| Credly badge · `aae74aa1` | [Open verified badge](https://www.credly.com/badges/aae74aa1-d7c3-4465-a0fa-3019b5323a12/public_url) |
+| Credly badge · `f66222e7` | [Open verified badge](https://www.credly.com/badges/f66222e7-2ea9-4085-99ea-0ffe2dd2822a/public_url) |
+| Credly badge · `fadc4d39` | [Open verified badge](https://www.credly.com/badges/fadc4d39-38c3-4e4d-a0f2-424309f20be9/public_url) |
 
 **Google Cloud Skills Boost**
 
-<p>
-  <a href="https://www.skills.google/public_profiles/353db11c-77ad-4c07-96fc-92776862955a/badges/25272023">
-    <img src="https://img.shields.io/badge/Introduction_to_Responsible_AI-Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Introduction to Responsible AI — Google Cloud Skills Boost"/>
-  </a>
-  <a href="https://www.skills.google/public_profiles/353db11c-77ad-4c07-96fc-92776862955a/badges/25271933">
-    <img src="https://img.shields.io/badge/Introduction_to_Large_Language_Models-Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Introduction to Large Language Models — Google Cloud Skills Boost"/>
-  </a>
-  <a href="https://www.skills.google/public_profiles/353db11c-77ad-4c07-96fc-92776862955a/badges/25271659">
-    <img src="https://img.shields.io/badge/Introduction_to_Generative_AI-Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Introduction to Generative AI — Google Cloud Skills Boost"/>
-  </a>
-</p>
-
-- [Introduction to Responsible AI](https://www.skills.google/public_profiles/353db11c-77ad-4c07-96fc-92776862955a/badges/25272023)
-- [Introduction to Large Language Models](https://www.skills.google/public_profiles/353db11c-77ad-4c07-96fc-92776862955a/badges/25271933)
-- [Introduction to Generative AI](https://www.skills.google/public_profiles/353db11c-77ad-4c07-96fc-92776862955a/badges/25271659)
+| Badge reference | Verification |
+|:--|:--|
+| Google Cloud badge · `25272023` | [Open badge](https://www.skills.google/public_profiles/353db11c-77ad-4c07-96fc-92776862955a/badges/25272023) |
+| Google Cloud badge · `25271933` | [Open badge](https://www.skills.google/public_profiles/353db11c-77ad-4c07-96fc-92776862955a/badges/25271933) |
+| Google Cloud badge · `25271659` | [Open badge](https://www.skills.google/public_profiles/353db11c-77ad-4c07-96fc-92776862955a/badges/25271659) |
 
 ### Course Completion Certificates
 
