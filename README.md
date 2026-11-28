@@ -6,6 +6,13 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=21&duration=2800&pause=900&color=64B5FF&center=true&vCenter=true&width=900&height=48&lines=AI+ENGINEER;APPLIED+AI+%26+GENERATIVE+AI;BUILDING+PRACTICAL+AI+APPLICATIONS;LLMs+%7C+RAG+%7C+AI+AGENTS+%7C+AUTOMATION" alt="Animated AI engineering role and focus"/>
 
+<p><sub>B.Tech CSE · Class of 2028 &nbsp;|&nbsp; Hyderabad, Telangana, India &nbsp;|&nbsp; Applied AI & Generative AI</sub></p>
+
+<p>
+  <a href="https://github.com/ruchith7111-dev?tab=followers"><img src="https://img.shields.io/github/followers/ruchith7111-dev?style=flat-square&label=Followers&logo=github&logoColor=white" alt="GitHub followers"/></a>
+  <a href="https://github.com/ruchith7111-dev?tab=repositories"><img src="https://img.shields.io/github/stars/ruchith7111-dev?affiliations=OWNER&style=flat-square&label=Repository%20stars&logo=github&logoColor=white" alt="Stars across owned GitHub repositories"/></a>
+</p>
+
 <br/>
 
 <a href="https://www.linkedin.com/in/ruchith-kamalampally-2ba33a311/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
@@ -42,25 +49,28 @@ These represent my current career direction and areas of interest, not claims of
 
 ### Programming Languages
 
-<p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" height="28"/>
-<img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" alt="C" height="28"/>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" height="28"/>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,c,java&theme=dark&perline=3"/>
+    <img src="https://skillicons.dev/icons?i=py,c,java&theme=light&perline=3" alt="Python, C and Java icons from Skill Icons"/>
+  </picture>
 </p>
 
 ### Data Analysis & Machine Learning Libraries
 
-<p>
-<img src="https://img.shields.io/badge/NumPy-4DABCF?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" height="28"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" height="28"/>
-<img src="https://img.shields.io/badge/Scikit-learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="Scikit-learn" height="28"/>
+<p align="center">
+  <img src="https://img.shields.io/badge/NumPy-4DABCF?style=flat-square&logo=numpy&logoColor=white" alt="NumPy"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas"/>
+  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="Scikit-learn"/>
 </p>
 
 ### Development & Version Control
 
-<p>
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" height="28"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" height="28"/>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,github&theme=dark&perline=2"/>
+    <img src="https://skillicons.dev/icons?i=git,github&theme=light&perline=2" alt="Git and GitHub icons from Skill Icons"/>
+  </picture>
 </p>
 
 ## ✦ 04 / MACHINE LEARNING & DATA SCIENCE
@@ -136,13 +146,13 @@ Tools and platforms I use or have explored across AI-assisted development, model
 ### AI Assistants & Coding Agents
 
 <p>
-<img src="https://img.shields.io/badge/ChatGPT-10A37F?style=flat-square&logo=openai&logoColor=white" alt="ChatGPT" height="28"/>
-<img src="https://img.shields.io/badge/OpenAI_Codex-202C3A?style=flat-square&logo=openai&logoColor=white" alt="OpenAI Codex" height="28"/>
+<img src="https://img.shields.io/badge/ChatGPT-10A37F?style=flat-square" alt="ChatGPT" height="28"/>
+<img src="https://img.shields.io/badge/OpenAI_Codex-202C3A?style=flat-square" alt="OpenAI Codex" height="28"/>
 <img src="https://img.shields.io/badge/Google_Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white" alt="Google Gemini" height="28"/>
 <img src="https://img.shields.io/badge/GitHub_Copilot-1F2328?style=flat-square&logo=githubcopilot&logoColor=white" alt="GitHub Copilot" height="28"/>
 <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude" height="28"/>
 <img src="https://img.shields.io/badge/Cursor-202020?style=flat-square&logo=cursor&logoColor=white" alt="Cursor" height="28"/>
-<a href="https://antigravity.google/"><img src="https://www.antigravity.google/assets/image/brand/antigravity-icon__full-color.png" alt="Google Antigravity logo" height="28"/></a> <img src="https://img.shields.io/badge/Antigravity-5266D5?style=flat-square" alt="Antigravity" height="28"/>
+<a href="https://antigravity.google/"><img src="https://img.shields.io/badge/Antigravity-5266D5?style=flat-square" alt="Google Antigravity" height="28"/></a>
 </p>
 
 Used or explored for understanding concepts, planning tasks, generating and reviewing code, debugging, and iterating on software.
@@ -171,7 +181,7 @@ Platforms connected to application data, project experimentation and practical l
 
 <p>
 <img src="https://img.shields.io/badge/Google_Cloud_Skills_Boost-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Cloud Skills Boost" height="28"/>
-<img src="https://img.shields.io/badge/IBM_SkillsBuild-1261FE?style=flat-square&logo=ibm&logoColor=white" alt="IBM SkillsBuild" height="28"/>
+<img src="https://img.shields.io/badge/IBM_SkillsBuild-1261FE?style=flat-square" alt="IBM SkillsBuild" height="28"/>
 </p>
 
 Used for structured learning and AI-related courses and credentials.
@@ -302,7 +312,7 @@ I aim to understand the requirement before coding, plan the smallest useful impl
 
 <p>
   <a href="https://www.credly.com/badges/aae74aa1-d7c3-4465-a0fa-3019b5323a12/public_url">
-    <img src="https://img.shields.io/badge/Foundations_in_Generative_AI-IBM_SkillsBuild-1261FE?style=flat-square&logo=ibm&logoColor=white" alt="Foundations in Generative AI — IBM SkillsBuild"/>
+    <img src="https://img.shields.io/badge/Foundations_in_Generative_AI-IBM_SkillsBuild-1261FE?style=flat-square" alt="Foundations in Generative AI — IBM SkillsBuild"/>
   </a>
   <a href="https://www.credly.com/badges/f66222e7-2ea9-4085-99ea-0ffe2dd2822a/public_url">
     <img src="https://img.shields.io/badge/Credly_Digital_Badge-View_Credential-5B6573?style=flat-square" alt="Additional Credly digital badge — view credential"/>
